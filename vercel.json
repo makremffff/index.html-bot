@@ -1,10 +1,9 @@
 {
-  "functions": {
-    "server.js": {
-      "runtime": "vercel"
-    }
-  },
   "routes": [
+    {
+      "src": "/api/user/(.*)",
+      "dest": "/server.js"
+    },
     {
       "src": "/api/(.*)",
       "dest": "/server.js"
